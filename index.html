@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An unexpected error occurred.">
+    <title>Internal Server Error</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, sans-serif;
+        color: #272930;
+        background: #f7f7f8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        padding: 24px;
+      }
+
+      main {
+        width: min(100%, 560px);
+        padding: 48px 32px;
+        text-align: center;
+        background: #fff;
+        border: 1px solid #e3e4e8;
+        border-radius: 12px;
+        box-shadow: 0 8px 28px rgb(0 0 0 / 6%);
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+
+      p {
+        margin: 0;
+        color: #60636b;
+        line-height: 1.6;
+      }
+
+      .code {
+        margin-bottom: 28px;
+        font-size: 18px;
+      }
+
+      .actions {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      a,
+      button {
+        min-width: 120px;
+        padding: 11px 18px;
+        border: 0;
+        border-radius: 6px;
+        font: inherit;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .primary {
+        color: #fff;
+        background: #335fff;
+      }
+
+      .secondary {
+        color: #272930;
+        background: #e9eaed;
+      }
+
+      .contact {
+        margin-top: 28px;
+        font-size: 14px;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #202020;
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Internal Server Error</h1>
+      <p class="code">500 | An unexpected error occurred</p>
+      <div class="actions">
+        <button class="secondary" type="button" onclick="history.back()">Back</button>
+        <a class="primary" href="https://www.roblox.com/">Home</a>
+      </div>
+      <p class="contact">If you continue to receive this message, check the <a href="https://status.roblox.com">service status</a>.</p>
+    </main>
+  </body>
+</html>
